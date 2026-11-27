@@ -1,0 +1,2 @@
+Tinta azul ;tinta ;3.5;0;4294967295;0.00;
+01;tinta azul ;unidade;15;2;12.00;01/12/2027
