@@ -1,4 +1,4 @@
-# Sistema de Controle de Estoque — Depósito Conquista (V2.9)
+# Sistema de Controle de Estoque — Depósito Conquista 
 
 ## 📋 Sobre o Projeto
 Protótipo de sistema de controle de estoque desenvolvido em *C++* como parte da disciplina *Projeto de Extensão 1* do curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS) do *Instituto Federal de São Paulo (IFSP) — Câmpus Campinas (Polo Vila Formosa)*.
